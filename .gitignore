@@ -1,0 +1,38 @@
+# Gradle files
+.gradle/
+build/
+app/build/
+
+# Android Studio / IntelliJ files
+.idea/
+*.iml
+*.iws
+
+# Local configuration file (SDK path, etc)
+local.properties
+
+# Log files
+*.log
+
+# Android Studio captures
+captures/
+
+# Keystore files
+*.jks
+*.keystore
+
+# Google Services configuration file
+# google-services.json
+
+# Lint files
+lint/
+
+# APK / Bundle / Test reports
+*.apk
+*.aar
+*.ap_
+*.aab
+
+# OS generated files
+.DS_Store
+Thumbs.db
